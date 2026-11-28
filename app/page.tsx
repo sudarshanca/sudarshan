@@ -1,69 +1,23 @@
-import Image from "next/image";
+import { profile, experience, skills, projects, capabilities } from "./data";
+import ThemeToggle from "./theme-toggle";
+import type { ReactNode } from "react";
 
-export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+function Badge({children}:{children:ReactNode}){return <span className="rounded-md bg-foreground px-2 py-0.5 text-xs font-semibold text-background">{children}</span>}
+function Avatar({children}:{children:ReactNode}){return <div className="flex size-12 shrink-0 items-center justify-center rounded-full border border-line bg-panel text-sm font-semibold">{children}</div>}
+function SectionTitle({label,title,description}:{label:string;title:string;description:string}){return <div className="mb-7 text-center"><Badge>{label}</Badge><h2 className="mt-3 text-3xl font-bold tracking-tighter sm:text-4xl">{title}</h2><p className="mt-2 text-sm leading-relaxed text-muted sm:text-base">{description}</p></div>}
+function Icon({name}:{name:string}){const paths:Record<string,ReactNode>={home:<><path d="m3 10 9-7 9 7v10H3z"/><path d="M9 20v-7h6v7"/></>,github:<><path d="M9 19c-4 1-4-2-6-2m12 5v-4a3.5 3.5 0 0 0-1-2.7c3.3-.4 6.7-1.6 6.7-7A5.5 5.5 0 0 0 19 4.5 5 5 0 0 0 19 1s-1.3-.4-4 1.5a13 13 0 0 0-7 0C5.3.6 4 1 4 1a5 5 0 0 0 0 3.5A5.5 5.5 0 0 0 2.3 8.3c0 5.4 3.4 6.6 6.7 7A3.5 3.5 0 0 0 8 18v4"/></>,linkedin:<><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7m0-10v.1M11 17v-7m0 3a3 3 0 0 1 6 0v4"/></>,mail:<><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></>,globe:<><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18"/></>,folder:<><path d="M3 7V5h7l2 2h9v13H3z"/></>};return <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>}
+export default function Home(){
+ return <main id="home" className="mx-auto w-full max-w-2xl px-6 pb-32 pt-16 sm:pt-24">
+ <div className="flex flex-col gap-10">
+ <section className="flex items-center justify-between gap-4"><div><h1 className="text-4xl font-bold tracking-tighter sm:text-6xl">Hi, I&apos;m Sudarshan</h1><p className="mt-3 max-w-lg text-base leading-relaxed sm:text-xl">{profile.intro}</p></div><div className="flex size-24 shrink-0 items-center justify-center rounded-full border border-line bg-panel text-2xl font-semibold sm:size-28">SR</div></section>
+ <section><h2 className="mb-2 text-xl font-bold">About</h2><p className="text-sm leading-relaxed text-muted">{profile.about}</p></section>
+ <section><h2 className="mb-3 text-xl font-bold">Work Experience</h2><div className="space-y-3">{experience.map(item=><details key={item.name} className="group"><summary className="flex cursor-pointer list-none items-center gap-3"><Avatar>{item.initials}</Avatar><div className="min-w-0 flex-1"><h3 className="text-sm font-semibold">{item.name} <span className="text-muted">›</span></h3><p className="text-xs text-muted">{item.subtitle}</p></div><span className="text-right text-xs text-muted">{item.period}</span></summary><p className="ml-15 mt-2 text-xs leading-relaxed text-muted">{item.description}</p></details>)}</div></section>
+ <section><h2 className="mb-3 text-xl font-bold">Education</h2><div className="flex items-center gap-3"><Avatar>BBA</Avatar><div className="flex-1"><h3 className="text-sm font-semibold">Bachelor of Business Administration</h3><p className="text-xs text-muted">Undergraduate degree</p></div><span className="text-xs text-muted">2020 – 2023</span></div></section>
+ <section><h2 className="mb-3 text-xl font-bold">Skills</h2><div className="flex flex-wrap gap-1.5">{skills.map(skill=><Badge key={skill}>{skill}</Badge>)}</div></section>
+ <section id="projects" className="pt-5"><SectionTitle label="My Projects" title="Check out my latest work" description="A selection of web applications, business platforms and mobile experiences I have worked on."/><div className="grid gap-4 sm:grid-cols-2">{projects.map(project=><article key={project.name} className="flex flex-col overflow-hidden rounded-lg border border-line"><div className="flex aspect-video items-center justify-center border-b border-line bg-panel"><div className="text-center"><span className="mx-auto mb-2 flex size-12 items-center justify-center rounded-lg border border-line bg-background text-lg font-bold">{project.initials}</span><span className="text-sm font-medium">{project.name}</span></div></div><div className="flex flex-1 flex-col gap-2 p-3"><div><h3 className="font-semibold">{project.name}</h3><p className="text-xs text-muted">{project.type}</p></div><p className="text-xs leading-relaxed text-muted">{project.description}</p><div className="mt-auto flex flex-wrap gap-1 pt-2">{project.skills.map(skill=><span key={skill} className="rounded bg-panel px-1.5 py-0.5 text-[10px] font-medium">{skill}</span>)}</div>{project.url&&<a href={project.url} target="_blank" rel="noreferrer" className="mt-1 flex w-fit items-center gap-1 rounded-md bg-foreground px-2 py-1 text-xs font-medium text-background"><Icon name="globe"/> Website</a>}</div></article>)}</div></section>
+ <section className="pt-5"><SectionTitle label="What I Do" title="I like building things" description="My core areas of development and technical expertise."/><div className="ml-6 border-l border-line">{capabilities.map((item,i)=><div key={item.name} className="relative pb-7 pl-9 last:pb-0"><div className="absolute -left-5 top-0 flex size-10 items-center justify-center rounded-full border border-line bg-panel text-xs font-semibold">0{i+1}</div><h3 className="text-sm font-semibold">{item.name}</h3><p className="mt-1 text-sm leading-relaxed text-muted">{item.description}</p></div>)}</div></section>
+ <section id="contact" className="pt-8"><SectionTitle label="Contact" title="Get in Touch" description="Interested in discussing a project or a full-stack development opportunity?"/><p className="text-center text-sm text-muted">Reach out on <a className="font-medium text-foreground underline underline-offset-4" href={profile.linkedin}>LinkedIn</a> or <a className="font-medium text-foreground underline underline-offset-4" href={"mailto:"+profile.email}>send me an email</a>.</p></section>
+ </div>
+ <nav aria-label="Portfolio navigation" className="fixed bottom-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1 rounded-full border border-line bg-background p-2 shadow-lg"><a className="dock-link" href="#home" aria-label="Home" title="Home"><Icon name="home"/></a><a className="dock-link" href="#projects" aria-label="Projects" title="Projects"><Icon name="folder"/></a><span className="mx-1 h-7 w-px bg-line"/><a className="dock-link" href={profile.github} aria-label="GitHub" title="GitHub"><Icon name="github"/></a><a className="dock-link" href={profile.linkedin} aria-label="LinkedIn" title="LinkedIn"><Icon name="linkedin"/></a><a className="dock-link" href={"mailto:"+profile.email} aria-label="Email" title="Email"><Icon name="mail"/></a><span className="mx-1 h-7 w-px bg-line"/><ThemeToggle/></nav>
+ </main>;
 }
