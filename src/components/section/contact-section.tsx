@@ -24,7 +24,7 @@ export default function ContactSection() {
           Get in Touch
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Have a development opportunity or want to discuss a project? Feel free to reach out.
+          For full-stack development roles and professional enquiries, you can reach me through the following channels.
         </p>
         <div className="flex w-full flex-col items-center gap-3 text-sm">
           <a href={DATA.contact.social.email.url} className="inline-flex max-w-full items-center gap-2 break-all text-foreground hover:underline underline-offset-4">
