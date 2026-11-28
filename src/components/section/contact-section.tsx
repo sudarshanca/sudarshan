@@ -1,4 +1,4 @@
-import { Mail, Phone, Linkedin, Github } from "lucide-react";
+import { Mail, Phone, Linkedin, Github, FileText } from "lucide-react";
 //import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { DATA } from "@/data/resume";
 
@@ -34,6 +34,9 @@ export default function ContactSection() {
             <Phone className="size-4 shrink-0" aria-hidden /> {DATA.contact.tel}
           </a>
           <div className="flex flex-wrap justify-center gap-2">
+            <a href={DATA.resumeUrl} target="_blank" rel="noopener noreferrer" aria-label="View CV (PDF, opens in a new tab)" className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-3 py-2 font-medium hover:bg-accent/50">
+              <FileText className="size-4" aria-hidden /> View CV
+            </a>
             <a href={DATA.contact.social.LinkedIn.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-3 py-2 font-medium hover:bg-accent/50">
               <Linkedin className="size-4" aria-hidden /> LinkedIn
             </a>
