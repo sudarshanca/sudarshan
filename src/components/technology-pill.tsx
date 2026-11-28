@@ -5,7 +5,7 @@ import { Typescript } from "@/components/ui/svgs/typescript";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
-import { ExpressIcon, RestApiIcon, JavaScriptIcon, TailwindIcon, ShadcnIcon, SqlIcon, PrismaIcon, D1Icon, GitIcon, GitHubIcon, CloudflareIcon, NginxIcon, FlutterIcon, HtmlIcon, CssIcon, BootstrapIcon } from "@/components/ui/svgs/skill-icons";
+import { ExpressIcon, RestApiIcon, JavaScriptIcon, TailwindIcon, ShadcnIcon, SqlIcon, PrismaIcon, D1Icon, GitIcon, GitHubIcon, CloudflareIcon, NginxIcon, FlutterIcon, HtmlIcon, CssIcon, BootstrapIcon, PhpIcon } from "@/components/ui/svgs/skill-icons";
 import { cn } from "@/lib/utils";
 
 const icons = {
@@ -17,7 +17,7 @@ const icons = {
   git: GitIcon, github: GitHubIcon, docker: Docker, cloudflare: CloudflareIcon,
   "cloudflare workers": CloudflareIcon, "cloudflare r2": HardDrive,
   nginx: NginxIcon, flutter: FlutterIcon, html: HtmlIcon, css: CssIcon,
-  bootstrap: BootstrapIcon, dart: Code2, android: Smartphone, ios: Smartphone,
+  bootstrap: BootstrapIcon, php: PhpIcon, dart: Code2, android: Smartphone, ios: Smartphone,
   authentication: ShieldCheck, "payment integrations": CreditCard,
   "multi-tenancy": Layers, rbac: ShieldCheck, "system design": Workflow,
   "admin dashboards": LayoutDashboard,

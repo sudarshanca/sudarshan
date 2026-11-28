@@ -45,3 +45,7 @@ export const CssIcon = (props: Props) => (
 export const BootstrapIcon = (props: Props) => (
   <svg {...props} viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="5" fill="#7952B3"/><path fill="#fff" d="M7 5h5.6c3 0 4.6 1.4 4.6 3.6 0 1.5-.9 2.5-2 2.9 1.8.3 2.8 1.5 2.8 3.2 0 2.6-1.9 4.3-5.1 4.3H7zm3 2.5v3.1h2.2c1.3 0 2-.6 2-1.6s-.7-1.5-2-1.5zm0 5.4v3.6h2.6c1.5 0 2.3-.6 2.3-1.8s-.8-1.8-2.3-1.8z"/></svg>
 );
+
+export const PhpIcon = (props: Props) => (
+  <svg {...props} viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="12" ry="8" fill="#777BB4"/><text x="12" y="14.6" fill="#fff" fontSize="8.2" fontFamily="Arial, sans-serif" fontWeight="bold" fontStyle="italic" textAnchor="middle">php</text></svg>
+);
