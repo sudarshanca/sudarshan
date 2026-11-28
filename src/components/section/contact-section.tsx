@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { Mail, Phone, Linkedin, Github } from "lucide-react";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { DATA } from "@/data/resume";
 
@@ -24,18 +24,24 @@ export default function ContactSection() {
           Get in Touch
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Want to chat? Just shoot me a dm{" "}
-          <Link
-            href={DATA.contact.social.X.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
-          >
-            with a direct question on twitter
-          </Link>{" "}
-          and I&apos;ll respond whenever I can. I will ignore all
-          soliciting.
+          Have a development opportunity or want to discuss a project? Feel free to reach out.
         </p>
+        <div className="flex w-full flex-col items-center gap-3 text-sm">
+          <a href={DATA.contact.social.email.url} className="inline-flex max-w-full items-center gap-2 break-all text-foreground hover:underline underline-offset-4">
+            <Mail className="size-4 shrink-0" aria-hidden /> {DATA.contact.email}
+          </a>
+          <a href={`tel:${DATA.contact.tel.replace(/\s/g, "")}`} className="inline-flex items-center gap-2 text-foreground hover:underline underline-offset-4">
+            <Phone className="size-4 shrink-0" aria-hidden /> {DATA.contact.tel}
+          </a>
+          <div className="flex flex-wrap justify-center gap-2">
+            <a href={DATA.contact.social.LinkedIn.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-3 py-2 font-medium hover:bg-accent/50">
+              <Linkedin className="size-4" aria-hidden /> LinkedIn
+            </a>
+            <a href={DATA.contact.social.GitHub.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-border bg-background px-3 py-2 font-medium hover:bg-accent/50">
+              <Github className="size-4" aria-hidden /> GitHub
+            </a>
+          </div>
+        </div>
       </div>
     </div>
   );
