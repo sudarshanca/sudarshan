@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import profile from "@/data/profile.json";
 import { projectPath, type Project } from "@/data/projects";
+import { PORTFOLIO_ASSETS } from "@/lib/portfolio-assets";
 
 export const isPreview = process.env.VERCEL_ENV === "preview";
 
@@ -21,7 +22,7 @@ export function absoluteUrl(path: string) {
 
 export const siteTitle = `${profile.name} | ${profile.jobTitle}`;
 export const siteDescription = `${profile.jobTitle} with ${profile.experience} years of experience building web and mobile applications using ${profile.technologies.slice(0, -1).join(", ")} and ${profile.technologies.at(-1)}.`;
-const socialImage = absoluteUrl(profile.socialImage);
+const socialImage = PORTFOLIO_ASSETS.homeOgImage;
 const socialImageAlt = `${profile.name}, ${profile.jobTitle}, with the SR monogram`;
 
 export const publicPages = {

@@ -2,6 +2,7 @@ import Navbar from "@/components/navbar";
 import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import profile from "@/data/profile.json";
+import { PORTFOLIO_ASSETS } from "@/lib/portfolio-assets";
 import { isPreview, siteTitle, siteUrl } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 import type { Metadata, Viewport } from "next";
@@ -28,11 +29,11 @@ export const metadata: Metadata = {
   authors: [{ name: profile.name, url: siteUrl }],
   icons: {
     icon: [
-      { url: "/icons/favicon-16.png", sizes: "16x16", type: "image/png" },
-      { url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: PORTFOLIO_ASSETS.favicon16, sizes: "16x16", type: "image/png" },
+      { url: PORTFOLIO_ASSETS.favicon32, sizes: "32x32", type: "image/png" },
       { url: "/icon.svg", sizes: "any", type: "image/svg+xml" },
     ],
-    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
+    apple: [{ url: PORTFOLIO_ASSETS.appleTouchIcon, sizes: "180x180", type: "image/png" }],
   },
   robots: isPreview ? { index: false, follow: false, googleBot: { index: false, follow: false } } : {
     index: true,

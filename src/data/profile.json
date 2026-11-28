@@ -8,8 +8,5 @@
     "github": "https://github.com/sudarshanca",
     "linkedin": "https://www.linkedin.com/in/sudarshanreddyca"
   },
-  "socialImage": "/og/home.png",
-  "socialSubtitle": "Building modern web and mobile applications.",
-  "socialTechnologies": ["Next.js", "Node.js", "Flutter", "PostgreSQL"],
   "technologies": ["Next.js", "React", "Node.js", "TypeScript", "Flutter", "PostgreSQL"]
 }

@@ -1,4 +1,5 @@
 import icons from "@/data/technology-icons.json";
+import { TECHNOLOGY_ICONS_PATH } from "@/lib/portfolio-assets";
 import { cn } from "@/lib/utils";
 
 const iconIds: Record<string, string> = icons;
@@ -8,7 +9,7 @@ export function TechnologyIcon({ name, className }: { name: string; className?: 
 
   return (
     <svg className={cn("technology-icon", className)} aria-hidden="true">
-      <use href={`/images/technology-icons.svg#${id}`} />
+      <use href={`${TECHNOLOGY_ICONS_PATH}#${id}`} />
     </svg>
   );
 }
