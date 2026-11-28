@@ -134,6 +134,12 @@ export const DATA = {
   projects: [
     {
       title: "Chat Collect",
+      slug: "chat-collect",
+      featured: true,
+      category: "Email collection and audience management",
+      overview: "A sample SaaS case study illustrating how creators can collect and organize audience sign-ups.",
+      approach: "Design a straightforward opt-in flow and a dashboard for managing subscribers.",
+      features: ["Email capture forms","Subscriber management","Dashboard reporting"],
       href: "https://chatcollect.com",
       dates: "Jan 2024 - Feb 2024",
       active: true,
@@ -162,6 +168,12 @@ export const DATA = {
     },
     {
       title: "Magic UI",
+      slug: "magic-ui",
+      featured: true,
+      category: "Reusable component library",
+      overview: "A sample component-library case study focused on reusable interface patterns.",
+      approach: "Create consistent, documented components that can be composed across different pages.",
+      features: ["Reusable components","Responsive layouts","Component documentation"],
       href: "https://magicui.design",
       dates: "June 2023 - Present",
       active: true,
@@ -194,6 +206,12 @@ export const DATA = {
     },
     {
       title: "llm.report",
+      slug: "llm-report",
+      featured: true,
+      category: "API analytics dashboard",
+      overview: "A sample analytics case study for exploring API usage and costs.",
+      approach: "Present usage information in a readable dashboard with useful filtering and summaries.",
+      features: ["Usage analytics","Request history","Cost reporting"],
       href: "https://llm.report",
       dates: "April 2023 - September 2023",
       active: true,
@@ -227,6 +245,12 @@ export const DATA = {
     },
     {
       title: "Automatic Chat",
+      slug: "automatic-chat",
+      featured: true,
+      category: "Customer support application",
+      overview: "A sample support-platform case study with conversation management.",
+      approach: "Organize customer enquiries and provide a straightforward support experience.",
+      features: ["Conversation management","Support dashboard","Chat interface"],
       href: "https://automatic.chat",
       dates: "April 2023 - March 2024",
       active: true,
@@ -253,6 +277,56 @@ export const DATA = {
       image: "",
       video:
         "https://pub-83c5db439b40468498f97946200806f7.r2.dev/automatic-chat.mp4",
+    },
+    {
+      "title": "Inventory Dashboard (Demo)",
+      "slug": "inventory-dashboard",
+      "featured": false,
+      "category": "Business management",
+      "overview": "A fictional inventory management dashboard for demonstrating the project detail layout.",
+      "approach": "Group inventory records, stock updates and reporting into a simple interface.",
+      "features": [
+        "Product management",
+        "Stock tracking",
+        "Inventory reports"
+      ],
+      "href": "",
+      "dates": "Demo project",
+      "active": false,
+      "description": "A sample dashboard for managing products, stock levels and inventory records.",
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "links": [],
+      "image": "",
+      "video": ""
+    },
+    {
+      "title": "Service Booking (Demo)",
+      "slug": "service-booking",
+      "featured": false,
+      "category": "Service platform",
+      "overview": "A fictional booking platform used to demonstrate the portfolio layout.",
+      "approach": "Provide a clear booking flow and an organized management dashboard.",
+      "features": [
+        "Service catalogue",
+        "Booking management",
+        "Responsive interface"
+      ],
+      "href": "",
+      "dates": "Demo project",
+      "active": false,
+      "description": "A sample web application for browsing services and managing bookings.",
+      "technologies": [
+        "React",
+        "Node.js",
+        "Tailwind CSS"
+      ],
+      "links": [],
+      "image": "",
+      "video": ""
     },
   ],
   

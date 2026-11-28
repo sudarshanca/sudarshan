@@ -28,6 +28,7 @@ function ProjectImage({ src, alt }: { src: string; alt: string }) {
 interface Props {
   title: string;
   href?: string;
+  detailHref?: string;
   description: string;
   dates: string;
   tags: readonly string[];
@@ -45,6 +46,7 @@ interface Props {
 export function ProjectCard({
   title,
   href,
+  detailHref,
   description,
   dates,
   tags,
@@ -63,9 +65,9 @@ export function ProjectCard({
     >
       <div className="relative shrink-0">
         <Link
-          href={href || "#"}
-          target="_blank"
-          rel="noopener noreferrer"
+          href={detailHref || href || "#"}
+          target={detailHref ? undefined : "_blank"}
+          rel={detailHref ? undefined : "noopener noreferrer"}
           className="block"
         >
           {video ? (
@@ -112,9 +114,9 @@ export function ProjectCard({
             <time className="text-xs text-muted-foreground">{dates}</time>
           </div>
           <Link
-            href={href || "#"}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={detailHref || href || "#"}
+            target={detailHref ? undefined : "_blank"}
+            rel={detailHref ? undefined : "noopener noreferrer"}
             className="text-muted-foreground hover:text-foreground transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
             aria-label={`Open ${title}`}
           >

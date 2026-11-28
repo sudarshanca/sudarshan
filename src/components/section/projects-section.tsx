@@ -1,8 +1,7 @@
-import BlurFade from "@/components/magicui/blur-fade";
-import { ProjectCard } from "@/components/project-card";
+import { ProjectGrid } from "@/components/project-grid";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import { DATA } from "@/data/resume";
-
-const BLUR_FADE_DELAY = 0.04;
 
 export default function ProjectsSection() {
     return (
@@ -31,26 +30,11 @@ export default function ProjectsSection() {
                         </p>
                     </div>
                 </div>
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 max-w-[800px] mx-auto auto-rows-fr">
-                    {DATA.projects.map((project, id) => (
-                        <BlurFade
-                            key={project.title}
-                            delay={BLUR_FADE_DELAY * 12 + id * 0.05}
-                            className="h-full"
-                        >
-                            <ProjectCard
-                                href={project.href}
-                                key={project.title}
-                                title={project.title}
-                                description={project.description}
-                                dates={project.dates}
-                                tags={project.technologies}
-                                image={project.image}
-                                video={project.video}
-                                links={project.links}
-                            />
-                        </BlurFade>
-                    ))}
+                <ProjectGrid projects={DATA.projects.filter((project) => project.featured).slice(0, 4)} />
+                <div className="flex justify-center">
+                    <Link href="/projects" className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2 text-sm font-medium hover:bg-accent/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                        View All Projects <ArrowRight className="size-4" aria-hidden />
+                    </Link>
                 </div>
             </div>
         </section>
