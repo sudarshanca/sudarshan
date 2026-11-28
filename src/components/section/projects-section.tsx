@@ -1,7 +1,7 @@
 import { ProjectGrid } from "@/components/project-grid";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { DATA } from "@/data/resume";
+import { PROJECTS } from "@/data/projects";
 
 export default function ProjectsSection() {
     return (
@@ -30,7 +30,7 @@ export default function ProjectsSection() {
                         </p>
                     </div>
                 </div>
-                <ProjectGrid projects={DATA.projects.filter((project) => project.featured).slice(0, 4)} />
+                <ProjectGrid projects={PROJECTS.filter((project) => project.featured).slice(0, 4)} headingLevel="h3" />
                 <div className="flex justify-center">
                     <Link href="/projects" className="inline-flex items-center gap-2 rounded-lg border border-border px-4 py-2 text-sm font-medium hover:bg-accent/50 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
                         View All Projects <ArrowRight className="size-4" aria-hidden />
