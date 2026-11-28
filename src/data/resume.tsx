@@ -1,5 +1,5 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon, NotebookIcon, Monitor, Server, Database, Smartphone, Layers, Cloud } from "lucide-react";
+import { HomeIcon, Monitor, Server, Database, Smartphone, Layers, Cloud } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
@@ -41,7 +41,6 @@ export const DATA = {
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
-    { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
   contact: {
     email: "sudarshanca77@gmail.com",
@@ -56,7 +55,7 @@ export const DATA = {
 
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/sudarshanreddyca/",
+        url: "https://www.linkedin.com/in/sudarshanreddyca",
         icon: Icons.linkedin,
 
         navbar: true,
