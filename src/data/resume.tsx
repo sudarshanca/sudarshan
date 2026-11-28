@@ -1,5 +1,5 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon, Monitor, Server, Database, Smartphone, Layers, Cloud, Play } from "lucide-react";
+import { HomeIcon, Monitor, Server, Database, Smartphone, Layers, Cloud } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
@@ -154,8 +154,8 @@ export const DATA = {
       video: "",
       links: [
         { type: "Website", href: "https://www.sewaguru.in/", icon: <Icons.globe className="size-3" /> },
-        { type: "Google Play", href: "https://play.google.com/store/apps/details?id=in.sewaguru.app", icon: <Play className="size-3" /> },
-        { type: "App Store", href: "https://apps.apple.com/in/app/sewaguru/id6809695636", icon: <Smartphone className="size-3" /> },
+        { type: "Google Play", href: "https://play.google.com/store/apps/details?id=in.sewaguru.app", icon: <Icons.googlePlay className="size-4 shrink-0" /> },
+        { type: "App Store", href: "https://apps.apple.com/in/app/sewaguru/id6809695636", icon: <Icons.appStore className="size-4 shrink-0" /> },
       ],
     },
     {

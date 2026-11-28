@@ -4,6 +4,22 @@ export type IconProps = React.HTMLAttributes<SVGElement>;
 
 export const Icons = {
   globe: (props: IconProps) => <GlobeIcon {...props} />,
+  googlePlay: (props: IconProps) => (
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" {...props}>
+      <path fill="#4285F4" d="M3.1 2.5c-.4.4-.6 1-.6 1.7v15.6c0 .7.2 1.3.6 1.7L12.8 12 3.1 2.5Z"/>
+      <path fill="#34A853" d="M3.1 2.5c.6-.6 1.5-.6 2.4-.1l12 6.8-4.7 2.8L3.1 2.5Z"/>
+      <path fill="#FBBC04" d="m17.5 9.2 3.5 2c.9.5.9 1.1 0 1.6l-3.5 2-4.7-2.8 4.7-2.8Z"/>
+      <path fill="#EA4335" d="m12.8 12 4.7 2.8-12 6.8c-.9.5-1.8.5-2.4-.1L12.8 12Z"/>
+    </svg>
+  ),
+  appStore: (props: IconProps) => (
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" {...props}>
+      <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#0A84FF"/>
+      <g fill="none" stroke="#fff" strokeWidth="2.1" strokeLinecap="round">
+        <path d="m8.7 5.7 1.7 2.9M13.3 5.7 7 16.8M5.3 14h8.3M16.6 14h2.1M14 9.4l4.2 7.4"/>
+      </g>
+    </svg>
+  ),
   email: (props: IconProps) => <MailIcon {...props} />,
   linkedin: (props: IconProps) => (
     <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" {...props}>

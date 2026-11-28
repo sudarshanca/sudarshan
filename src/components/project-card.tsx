@@ -57,6 +57,8 @@ export function ProjectCard({
   links,
   className,
 }: Props) {
+  const websiteLink = links?.find((item) => item.type === "Website");
+
   return (
     <div
       className={cn(
@@ -86,25 +88,22 @@ export function ProjectCard({
             <div className="w-full h-48 bg-muted" />
           )}
         </Link>
-        {links && links.length > 0 && (
-          <div className="absolute top-2 right-2 flex flex-wrap gap-2">
-            {links.map((link, idx) => (
-              <Link
-                href={link.href}
-                key={idx}
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={(e) => e.stopPropagation()}
+        {websiteLink && (
+          <div className="absolute top-2 right-2">
+            <Link
+              href={websiteLink.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Visit ${title} website (opens in a new tab)`}
+            >
+              <Badge
+                className="flex items-center gap-1.5 whitespace-nowrap text-xs bg-black text-white hover:bg-black/90"
+                variant="default"
               >
-                <Badge
-                  className="flex items-center gap-1.5 text-xs bg-black text-white hover:bg-black/90"
-                  variant="default"
-                >
-                  {link.icon}
-                  {link.type}
-                </Badge>
-              </Link>
-            ))}
+                {websiteLink.icon}
+                Website
+              </Badge>
+            </Link>
           </div>
         )}
       </div>

@@ -39,7 +39,7 @@ export default async function ProjectPage({ params }: Props) {
         <h1 className="mt-3 text-3xl font-semibold tracking-tighter leading-tight md:text-4xl">{project.title}</h1>
         <div className="mt-3 prose max-w-full text-sm text-muted-foreground dark:prose-invert"><Markdown>{project.description}</Markdown></div>
         {project.links.length > 0 && <div className="mt-4 flex flex-wrap gap-2">{project.links.map((link) => (
-          <a key={link.type} href={link.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-lg border border-border px-3 py-1.5 text-sm hover:bg-accent/50">{link.icon}{link.type}</a>
+          <a key={link.type} href={link.href} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center gap-2 rounded-xl border border-border bg-background ring-2 ring-border/20 px-3 text-sm font-medium text-foreground transition-colors hover:bg-accent/50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring whitespace-nowrap" aria-label={`${link.type} (opens in a new tab)`}><span className="flex size-4 shrink-0 items-center justify-center [&>svg]:size-4" aria-hidden="true">{link.icon}</span>{link.type}</a>
         ))}</div>}
       </div>
       <div className="overflow-hidden rounded-xl border border-border bg-muted">
