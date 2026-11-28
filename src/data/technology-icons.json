@@ -34,5 +34,14 @@
   "multi-tenancy": "layers",
   "rbac": "shield-check",
   "system design": "workflow",
-  "admin dashboards": "layout-dashboard"
+  "admin dashboards": "layout-dashboard",
+  "nextauth.js": "shield-check",
+  "tanstack query": "rest-api-icon",
+  "zustand": "layers",
+  "razorpay": "credit-card",
+  "phonepe": "credit-card",
+  "nodemailer": "rest-api-icon",
+  "supabase": "sql-icon",
+  "s3-compatible storage": "hard-drive",
+  "docker compose": "docker"
 }
