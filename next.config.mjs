@@ -22,6 +22,9 @@ const nextConfig = {
             key: "Permissions-Policy",
             value: "camera=(), microphone=(), geolocation=()",
           },
+          ...(process.env.VERCEL_ENV === "preview" ? [
+            { key: "X-Robots-Tag", value: "noindex, nofollow" },
+          ] : []),
         ],
       },
     ];

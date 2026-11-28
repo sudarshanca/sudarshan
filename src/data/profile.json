@@ -1,0 +1,14 @@
+{
+  "name": "Sudarshan Reddy CA",
+  "jobTitle": "Full Stack Developer",
+  "experience": "3+",
+  "siteUrl": "https://sudarshanca.vercel.app",
+  "profileImage": "https://ik.imagekit.io/pj6cjkmph/portfolio/sudarshanreddyca.jpeg",
+  "social": {
+    "github": "https://github.com/sudarshanca",
+    "linkedin": "https://www.linkedin.com/in/sudarshanreddyca"
+  },
+  "socialSubtitle": "Building modern web and mobile applications.",
+  "socialTechnologies": ["Next.js", "Node.js", "Flutter", "PostgreSQL"],
+  "technologies": ["Next.js", "React", "Node.js", "TypeScript", "Flutter", "PostgreSQL"]
+}

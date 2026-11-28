@@ -1,0 +1,327 @@
+[
+  {
+    "title": "CrewDogs",
+    "slug": "crewdogs",
+    "featured": true,
+    "category": "Travel & accommodation marketplace",
+    "dates": "",
+    "description": "Frontend development for a lodging marketplace connecting military personnel, veterans and their families with accommodation options.",
+    "overview": "CrewDogs serves the US military community by helping travellers find short- and medium-term stays, including vacation rentals and accommodation for military travel.",
+    "approach": "Contributed to the web frontend using HTML, CSS, JavaScript and Bootstrap, focusing on responsive layouts and user-facing interfaces.",
+    "features": [
+      "Accommodation search by destination, dates and guests",
+      "Property listings and stay information",
+      "Military-focused lodging and travel options",
+      "Responsive web interfaces"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Bootstrap"
+    ],
+    "href": "https://www.crewdogs.com/",
+    "image": "/images/projects/crewdogs.webp",
+    "video": "",
+    "links": [
+      {
+        "type": "Website",
+        "href": "https://www.crewdogs.com/"
+      }
+    ],
+    "seoFocus": "Frontend Development"
+  },
+  {
+    "title": "Sewaguru",
+    "slug": "sewaguru",
+    "featured": true,
+    "category": "Home services marketplace",
+    "dates": "2026",
+    "description": "Developed a home services marketplace with a web platform and a cross-platform Flutter app for Android and iOS, available on Google Play and the App Store.",
+    "overview": "Sewaguru helps customers discover local home services, check pricing and availability, and book professionals. The Flutter mobile app lets customers browse services, choose a location and appointment, manage bookings and receive service updates on Android and iOS.",
+    "approach": "Developed the Flutter mobile application for Android and iOS, integrating it with backend REST APIs for authentication, service discovery, location-based availability, booking management and checkout. Also contributed to the web platform, administration tools and backend services.",
+    "features": [
+      "Cross-platform Flutter application for Android and iOS",
+      "Service discovery and location-based availability",
+      "Instant booking and inspection-based service requests",
+      "Branch, date and time selection",
+      "Dynamic estimates and service packages",
+      "Booking management, payment options and service updates"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "JavaScript",
+      "Node.js",
+      "Express.js",
+      "Flutter",
+      "Dart",
+      "PostgreSQL",
+      "Prisma"
+    ],
+    "href": "https://www.sewaguru.in/",
+    "image": "/images/projects/sewaguru.webp",
+    "video": "",
+    "links": [
+      {
+        "type": "Website",
+        "href": "https://www.sewaguru.in/"
+      },
+      {
+        "type": "Google Play",
+        "href": "https://play.google.com/store/apps/details?id=in.sewaguru.app"
+      },
+      {
+        "type": "App Store",
+        "href": "https://apps.apple.com/in/app/sewaguru/id6809695636"
+      }
+    ],
+    "seoFocus": "Web & Flutter App Development",
+    "socialTechnologies": [
+      "Flutter",
+      "Node.js",
+      "PostgreSQL",
+      "Tailwind CSS"
+    ],
+    "application": {
+      "category": "LifestyleApplication",
+      "operatingSystems": [
+        "Android",
+        "iOS"
+      ]
+    }
+  },
+  {
+    "title": "StoreTenat",
+    "slug": "storetenat",
+    "featured": true,
+    "category": "Multi-tenant e-commerce SaaS",
+    "dates": "In development",
+    "description": "A multi-tenant commerce platform for small businesses to manage product catalogues, storefronts and online selling from a dedicated dashboard.",
+    "overview": "StoreTenat is designed around a shared platform API, platform administration, merchant management and customer storefront applications. Its catalogue-first model allows businesses to publish products before enabling online ordering.",
+    "approach": "Developing a modular multi-application architecture using Next.js and an Express API on Cloudflare Workers. Separate platform and commerce D1 databases, tenant-aware access and R2 media storage support merchant isolation and storefront delivery.",
+    "features": [
+      "Platform administration and merchant dashboards",
+      "Product catalogue, variants and inventory management",
+      "Tenant-specific storefronts",
+      "Catalogue-only and online ordering workflows",
+      "Custom domain and payment integration workflows"
+    ],
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "Cloudflare Workers",
+      "Cloudflare D1",
+      "Cloudflare R2",
+      "Prisma"
+    ],
+    "href": "",
+    "image": "",
+    "video": "",
+    "links": [],
+    "seoFocus": "Multi-Tenant E-Commerce SaaS",
+    "socialTechnologies": [
+      "Next.js",
+      "TypeScript",
+      "Cloudflare Workers",
+      "Cloudflare D1"
+    ],
+    "application": {
+      "category": "BusinessApplication",
+      "operatingSystems": [
+        "Web browser"
+      ]
+    }
+  },
+  {
+    "title": "Sadhana Silks",
+    "slug": "sadhana-silks",
+    "featured": true,
+    "category": "Fashion e-commerce website",
+    "dates": "",
+    "description": "An online fashion store showcasing silk sarees, festive collections and traditional apparel for men and women.",
+    "overview": "Sadhana Silks offers a digital boutique experience with category-based shopping, curated silk sarees, ethnic wear and festive collections. Customers can explore product information, compare prices and follow order updates through their accounts.",
+    "approach": "The storefront organizes a varied apparel catalogue into clear categories and collections, with dedicated product pages, featured collections and shopping support information.",
+    "features": [
+      "Category and collection navigation",
+      "Product catalogue and detail pages",
+      "Product pricing and discount displays",
+      "Featured and newly added product collections",
+      "Customer account and order tracking",
+      "Shipping, refund and customer support information"
+    ],
+    "technologies": [
+      "Next.js"
+    ],
+    "href": "https://www.sadhanasilks.com/",
+    "image": "/images/projects/sadhana-silks.webp",
+    "video": "",
+    "links": [
+      {
+        "type": "Website",
+        "href": "https://www.sadhanasilks.com/"
+      }
+    ],
+    "seoFocus": "Fashion E-Commerce Website"
+  },
+  {
+    "title": "Joshua Interiors",
+    "slug": "joshua-interiors",
+    "featured": false,
+    "category": "Interior design website",
+    "dates": "",
+    "description": "An interior design portfolio website presenting residential and commercial services, project imagery and consultation pathways.",
+    "overview": "The website helps prospective customers explore interior design services, understand design stages and contact the team about their spaces.",
+    "approach": "Combined service content, visual project presentation and a staged design process to make consultation and project enquiries easier.",
+    "features": [
+      "Residential and commercial interior services",
+      "Project and design galleries",
+      "Consultation and layout planning information",
+      "Project enquiry options"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ],
+    "href": "https://joshuainteriors.in/",
+    "image": "/images/projects/joshua-interiors.webp",
+    "video": "",
+    "links": [
+      {
+        "type": "Website",
+        "href": "https://joshuainteriors.in/"
+      }
+    ],
+    "seoFocus": "Interior Design Website",
+    "socialTechnologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ]
+  },
+  {
+    "title": "Vardhann",
+    "slug": "vardhann",
+    "featured": false,
+    "category": "Construction & real estate website",
+    "dates": "",
+    "description": "A business website for construction, renovation and real estate services, with separate journeys for building and property enquiries.",
+    "overview": "Vardhann presents residential and commercial construction, civil works and property services, helping visitors understand the scope of each offering.",
+    "approach": "Separated construction and real estate navigation, using project imagery and explanations of construction stages to guide enquiries.",
+    "features": [
+      "Residential and commercial construction services",
+      "Renovation and civil works",
+      "Construction stages and project galleries",
+      "Home, plot and commercial property enquiries"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ],
+    "href": "https://vardhann.in/",
+    "image": "/images/projects/vardhann.webp",
+    "video": "",
+    "links": [
+      {
+        "type": "Website",
+        "href": "https://vardhann.in/"
+      }
+    ],
+    "seoFocus": "Construction & Real Estate Website",
+    "socialTechnologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ]
+  },
+  {
+    "title": "CNL Enterprises",
+    "slug": "cnl-enterprises",
+    "featured": false,
+    "category": "Dealer catalogue website",
+    "dates": "",
+    "description": "A multi-division dealer website presenting construction machinery, tractors and three-wheelers with clear sales and after-sales enquiry pathways.",
+    "overview": "The catalogue helps customers distinguish BULL construction equipment, Massey Ferguson tractors and TVS three-wheelers, explore models and find the appropriate dealer support.",
+    "approach": "Organised product information by dealership division and connected relevant product pages to sales, service and spare-parts contact options.",
+    "features": [
+      "Division-based product navigation",
+      "Equipment and vehicle model information",
+      "Product imagery",
+      "Sales, service and spare-parts enquiries"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ],
+    "href": "https://cnlenterprises.in/",
+    "image": "/images/projects/cnl-enterprises.webp",
+    "video": "",
+    "links": [
+      {
+        "type": "Website",
+        "href": "https://cnlenterprises.in/"
+      }
+    ],
+    "seoFocus": "Dealer Catalogue Website",
+    "socialTechnologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ]
+  },
+  {
+    "title": "CrossCourt Academy",
+    "slug": "crosscourt-academy",
+    "featured": false,
+    "category": "Sports facility booking website",
+    "dates": "",
+    "description": "A badminton court booking platform with live availability, reservations, payment options and memberships for players in Ballari.",
+    "overview": "CrossCourt Academy lets players compare courts, choose available time slots, review prices and reserve sessions. Membership plans support regular players.",
+    "approach": "Organised the booking journey around court selection, date and slot availability, transparent pricing and confirmation.",
+    "features": [
+      "Court details and real-time slot availability",
+      "Date-based court reservations",
+      "UPI and counter payment options",
+      "Membership plans and eligible discounts",
+      "Booking records and customer support"
+    ],
+    "technologies": [
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ],
+    "href": "https://crosscourtacademy.com/",
+    "image": "/images/projects/crosscourt-academy.webp",
+    "video": "",
+    "links": [
+      {
+        "type": "Website",
+        "href": "https://crosscourtacademy.com/"
+      }
+    ],
+    "seoFocus": "Badminton Court Booking Website",
+    "socialTechnologies": [
+      "HTML",
+      "Tailwind CSS",
+      "JavaScript",
+      "PHP"
+    ]
+  }
+]

@@ -1,46 +1,25 @@
-<div align="center">
-<img alt="Portfolio" src="https://github.com/dillionverma/portfolio/assets/16860528/57ffca81-3f0a-4425-b31d-094f61725455" width="90%">
-</div>
+# Sudarshan Reddy CA Portfolio
 
-# Portfolio [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdillionverma%2Fportfolio)
+Portfolio for Sudarshan Reddy CA, a Full Stack Developer. Built with Next.js App Router, TypeScript, Tailwind CSS, and locally hosted Geist fonts. [Production site](https://sudarshanca.vercel.app)
 
-Built with next.js, [shadcn/ui](https://ui.shadcn.com/), and [magic ui](https://magicui.design/), deployed on Vercel.
+## Local development
 
-# Features
+1. Use Node.js 20.9 or later and pnpm 10.28.2. Corepack can run the version pinned in `package.json`.
+2. Run `pnpm install --frozen-lockfile` and `pnpm dev`.
+3. Run `pnpm typecheck`, `pnpm lint`, and `pnpm build` before deploying. Use `pnpm start` to serve the production build locally.
 
-- Setup only takes a few minutes by editing the [single config file](./src/data/resume.tsx)
-- Built using Next.js 14, React, Typescript, Shadcn/UI, TailwindCSS, Framer Motion, Magic UI
-- Responsive for different devices
-- Optimized for Next.js and Vercel
+## Content and social images
 
-# Getting Started Locally
+- Edit the author details in `src/data/profile.json`, project entries in `src/data/projects.json`, and work and education information in `src/data/resume.tsx`.
+- Keep existing project slugs stable. Each project record drives its detail route, metadata, structured data, and sitemap entry. Register new indexable top-level pages in `publicPages` in `src/lib/seo.ts` to share their metadata with the sitemap.
+- Place project logos in `public/images/projects/` as WebP files and reference them from the project data. Project cards use the first four listed technologies unless `socialTechnologies` selects a different subset. Projects without a supplied logo use a type-only card.
+- Run `pnpm generate:social` after updating the profile, project data, or monogram. The generator uses a local Chrome, Chromium, or Edge installation. Set `CHROMIUM_BIN` to its executable path if needed. Commit the resulting PNGs from `public/og/` and `public/icons/`. The production build checks the images and serves them as static files.
 
-1. Clone this repository to your local machine:
+## Deployment and discovery
 
-   ```bash
-   git clone https://github.com/dillionverma/portfolio
-   ```
+- `NEXT_PUBLIC_SITE_URL` is optional and defaults to `https://sudarshanca.vercel.app`. Use the public HTTPS origin when setting an override. Vercel preview deployments emit `noindex, nofollow` and retain production canonicals.
+- Set `NEXT_PUBLIC_RESUME_URL` to the public location of the CV PDF to enable the CV links. You can use `/resume.pdf` after adding the actual PDF to `public/`.
+- Add `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION` if you choose HTML meta tag verification. After deploying the reviewed `develop` commit to production, verify the property and submit `https://sudarshanca.vercel.app/sitemap.xml` in Google Search Console and Bing Webmaster Tools. [Google Search Console](https://developers.google.com/search/docs/monitor-debug/search-console-start) · [Bing Webmaster Tools](https://www.bing.com/webmasters/)
+- Check the homepage and project URLs in LinkedIn Post Inspector and Facebook Sharing Debugger after deployment. Refresh the scrape if a platform still shows a cached image. [LinkedIn Post Inspector](https://www.linkedin.com/post-inspector/) · [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/)
 
-2. Move to the cloned directory
-
-   ```bash
-   cd portfolio
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   pnpm install
-   ```
-
-4. Start the local Server:
-
-   ```bash
-   pnpm dev
-   ```
-
-5. Open the [Config file](./src/data/resume.tsx) and make changes
-
-# License
-
-Licensed under the [MIT license](https://github.com/dillionverma/portfolio/blob/main/LICENSE.md).
+[MIT License](LICENSE)
