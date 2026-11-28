@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import Markdown from "react-markdown";
-import { Badge } from "@/components/ui/badge";
+import { TechnologyPill } from "@/components/technology-pill";
 import { DATA } from "@/data/resume";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -59,7 +59,7 @@ export default async function ProjectPage({ params }: Props) {
       </section>
       {project.technologies.length > 0 && <section className="flex flex-col gap-3">
         <h2 className="text-xl font-bold">Technologies Used</h2>
-        <div className="flex flex-wrap gap-1.5">{project.technologies.map((tag) => <Badge key={tag} variant="outline" className="border-border">{tag}</Badge>)}</div>
+        <div className="flex flex-wrap gap-2">{project.technologies.map((tag) => <TechnologyPill key={tag} name={tag} />)}</div>
       </section>}
       <nav aria-label="More projects" className="grid gap-3 border-t border-border pt-6 sm:grid-cols-2">
         {previous ? <Link href={`/project/${previous.slug}`} className="rounded-lg border border-border p-4 hover:bg-accent/50"><span className="flex items-center gap-1 text-xs text-muted-foreground"><ChevronLeft className="size-3" />Previous project</span><span className="mt-1 block text-sm font-medium">{previous.title}</span></Link> : <div className="hidden sm:block" />}

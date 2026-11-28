@@ -1,4 +1,5 @@
 import { Badge } from "@/components/ui/badge";
+import { TechnologyIcon } from "@/components/technology-pill";
 import { DATA } from "@/data/resume";
 import { Timeline, TimelineItem, TimelineConnectItem } from "@/components/timeline";
 
@@ -35,7 +36,8 @@ export default function ExpertiseSection() {
                 <p className="text-sm text-muted-foreground leading-relaxed wrap-break-word">{item.description}</p>
                 <div className="mt-1 flex flex-wrap items-start gap-2">
                   {item.tools.map((tool) => (
-                    <Badge key={tool} className="text-xs bg-primary text-primary-foreground rounded-md font-medium">
+                    <Badge key={tool} className="flex items-center gap-1.5 text-xs bg-background text-foreground border-border rounded-md font-medium">
+                      <TechnologyIcon name={tool} className="size-3.5" />
                       {tool}
                     </Badge>
                   ))}

@@ -32,3 +32,16 @@ export const CloudflareIcon = (props: Props) => (
 export const NginxIcon = (props: Props) => (
   <svg {...props} viewBox="0 0 24 24"><path fill="#009639" d="m12 1 10 5.5v11L12 23 2 17.5v-11z"/><path d="M7.5 17V7l9 10V7" fill="none" stroke="white" strokeWidth="2.5" strokeLinejoin="round" strokeLinecap="round"/></svg>
 );
+
+export const FlutterIcon = (props: Props) => (
+  <svg {...props} viewBox="0 0 24 24"><path fill="#54C5F8" d="M14 1 2 13l4 4L22 1zM14 12l-8 8 4 4 12-12z"/><path fill="#01579B" d="m10 16 8 8h-8l-4-4z"/><path fill="#29B6F6" d="m14 12-8 8 4 4 8-8z"/></svg>
+);
+export const HtmlIcon = (props: Props) => (
+  <svg {...props} viewBox="0 0 24 24"><path fill="#E44D26" d="M2 1h20l-2 20-8 2-8-2z"/><path fill="#F16529" d="M12 3h8l-1.6 16.4-6.4 1.8z"/><path fill="#fff" d="M6 5h12l-.3 3H9l.2 2.5h8.2l-.7 7-4.7 1.4-4.7-1.4-.4-3.5h3l.2 1.2 1.9.6 1.9-.6.3-2H6.8z"/></svg>
+);
+export const CssIcon = (props: Props) => (
+  <svg {...props} viewBox="0 0 24 24"><path fill="#1572B6" d="M2 1h20l-2 20-8 2-8-2z"/><path fill="#33A9DC" d="M12 3h8l-1.6 16.4-6.4 1.8z"/><path fill="#fff" d="M6 5h12l-.3 3-7.6 3h7.3l-.7 6.5-4.7 1.4-4.7-1.4-.4-3.5h3l.2 1.2 1.9.6 1.9-.6.3-2H7l-.3-3 7.6-3H6.3z"/></svg>
+);
+export const BootstrapIcon = (props: Props) => (
+  <svg {...props} viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="5" fill="#7952B3"/><path fill="#fff" d="M7 5h5.6c3 0 4.6 1.4 4.6 3.6 0 1.5-.9 2.5-2 2.9 1.8.3 2.8 1.5 2.8 3.2 0 2.6-1.9 4.3-5.1 4.3H7zm3 2.5v3.1h2.2c1.3 0 2-.6 2-1.6s-.7-1.5-2-1.5zm0 5.4v3.6h2.6c1.5 0 2.3-.6 2.3-1.8s-.8-1.8-2.3-1.8z"/></svg>
+);
