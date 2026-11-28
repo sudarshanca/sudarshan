@@ -85,16 +85,16 @@ export const DATA = {
         "Develop web applications, admin dashboards, and backend APIs. Implement authentication, payment integrations, and database-backed features, and manage application deployment using Docker.",
     },
     {
-      company: "Inventory Management",
-      href: "",
+      company: "ExcellentITS",
+      href: "https://queue1.net/LandingPage/",
       badges: [],
       location: "",
-      title: "Developer",
+      title: "Frontend Developer — Queue1 (Inventory Management)",
       logoUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/queue1.png",
       start: "Dec 2024",
       end: "Dec 2025",
       description:
-        "Worked on an inventory management application designed to support business operations and organize inventory workflows.",
+        "Worked on Queue1, an inventory management application, through ExcellentITS. Contributed to frontend development using HTML, CSS, JavaScript and Bootstrap, focusing on responsive interfaces and inventory management workflows.",
     },
     {
       company: "Crewdogs",
