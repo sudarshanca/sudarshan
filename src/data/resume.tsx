@@ -19,6 +19,7 @@ export const DATA = {
   summary:
     "I’m a Full Stack Developer with 3+ years of experience building responsive websites, admin dashboards, REST APIs, business platforms, and mobile applications. I work with Next.js, React, TypeScript, Node.js, Express.js, Flutter, PostgreSQL, and Prisma. My focus is on clean, maintainable code, reliable application architecture, and user-friendly software.",
   avatarUrl: "/me.png",
+  resumeUrl: "/resume.pdf",
   skills: [
     { name: "Node.js", icon: Nodejs },
     { name: "Express.js", icon: ExpressIcon },

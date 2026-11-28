@@ -9,7 +9,7 @@ import ContactSection from "@/components/section/contact-section";
 import ExpertiseSection from "@/components/section/expertise-section";
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, FileText, Mail, Linkedin, Github } from "lucide-react";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -51,6 +51,22 @@ export default function Page() {
               <Markdown>
                 {DATA.summary}
               </Markdown>
+            </div>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 5}>
+            <div className="flex flex-wrap items-center gap-2">
+              <a href={DATA.resumeUrl} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center gap-2 rounded-lg border border-primary bg-primary px-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring" aria-label="View CV (PDF, opens in a new tab)">
+                <FileText className="size-4" aria-hidden /> View CV <ArrowUpRight className="size-3" aria-hidden />
+              </a>
+              <a href={DATA.contact.social.LinkedIn.url} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center gap-2 rounded-lg border border-border bg-background px-3 text-sm font-medium transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                <Linkedin className="size-4" aria-hidden /> LinkedIn
+              </a>
+              <a href={DATA.contact.social.GitHub.url} target="_blank" rel="noopener noreferrer" className="inline-flex h-9 items-center gap-2 rounded-lg border border-border bg-background px-3 text-sm font-medium transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                <Github className="size-4" aria-hidden /> GitHub
+              </a>
+              <a href={DATA.contact.social.email.url} className="inline-flex h-9 items-center gap-2 rounded-lg border border-border bg-background px-3 text-sm font-medium transition-colors hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
+                <Mail className="size-4" aria-hidden /> Email
+              </a>
             </div>
           </BlurFade>
         </div>
