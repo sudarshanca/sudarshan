@@ -1,5 +1,5 @@
 import { Icons } from "@/components/icons";
-import { HomeIcon, Monitor, Server, Database, Smartphone, Layers, Cloud } from "lucide-react";
+import { HomeIcon, Monitor, Server, Database, Smartphone, Layers, Cloud, Play } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
@@ -143,16 +143,20 @@ export const DATA = {
       featured: true,
       category: "Home services marketplace",
       dates: "2026",
-      description: "A web and mobile service marketplace for discovering and booking local home services, with flexible pricing and scheduling workflows.",
-      overview: "Sewaguru brings service discovery, branch selection, service details, quotations and bookings into a unified web and mobile experience.",
-      approach: "Full-stack development across customer-facing applications, administration tools and backend APIs, with reusable service templates and mobile-first booking flows.",
-      features: ["Service categories and detail pages","Instant booking and inspection-based service requests","Branch and date selection","Dynamic estimates and service packages","Android and iOS application experiences"],
-      technologies: ["HTML","CSS","Tailwind CSS","JavaScript","Node.js","Express.js","Flutter","PostgreSQL","Prisma"],
+      description: "Developed a home services marketplace with a web platform and a cross-platform Flutter app for Android and iOS, available on Google Play and the App Store.",
+      overview: "Sewaguru helps customers discover local home services, check pricing and availability, and book professionals. The Flutter mobile app lets customers browse services, choose a location and appointment, manage bookings and receive service updates on Android and iOS.",
+      approach: "Developed the Flutter mobile application for Android and iOS, integrating it with backend REST APIs for authentication, service discovery, location-based availability, booking management and checkout. Also contributed to the web platform, administration tools and backend services.",
+      features: ["Cross-platform Flutter application for Android and iOS","Service discovery and location-based availability","Instant booking and inspection-based service requests","Branch, date and time selection","Dynamic estimates and service packages","Booking management, payment options and service updates"],
+      technologies: ["HTML","CSS","Tailwind CSS","JavaScript","Node.js","Express.js","Flutter","Dart","PostgreSQL","Prisma"],
       href: "https://www.sewaguru.in/",
       image: "https://ik.imagekit.io/pj6cjkmph/portfolio/LOGO.png",
       active: true,
       video: "",
-      links: [{ type: "Website", href: "https://www.sewaguru.in/", icon: <Icons.globe className="size-3" /> }],
+      links: [
+        { type: "Website", href: "https://www.sewaguru.in/", icon: <Icons.globe className="size-3" /> },
+        { type: "Google Play", href: "https://play.google.com/store/apps/details?id=in.sewaguru.app", icon: <Play className="size-3" /> },
+        { type: "App Store", href: "https://apps.apple.com/in/app/sewaguru/id6809695636", icon: <Smartphone className="size-3" /> },
+      ],
     },
     {
       title: "StoreTenat",
