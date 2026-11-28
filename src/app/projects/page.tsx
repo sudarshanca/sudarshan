@@ -16,7 +16,6 @@ export default function ProjectsPage() {
         </Link>
         <h1 className="mb-2 text-2xl font-semibold tracking-tight">Projects <span className="ml-1 rounded-md border border-border bg-card px-2 py-1 text-sm text-muted-foreground">{DATA.projects.length} projects</span></h1>
         <p className="text-sm text-muted-foreground">Explore a collection of web applications, platforms and development projects.</p>
-        <p className="mt-2 text-xs text-muted-foreground">Demo content — project information will be updated.</p>
       </BlurFade>
       <ProjectGrid projects={DATA.projects} />
     </section>

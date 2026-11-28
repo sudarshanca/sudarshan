@@ -19,7 +19,7 @@ function ProjectImage({ src, alt }: { src: string; alt: string }) {
     <img
       src={src}
       alt={alt}
-      className="w-full h-48 object-cover"
+      className="w-full h-48 object-contain p-6 bg-background"
       onError={() => setImageError(true)}
     />
   );
@@ -111,7 +111,7 @@ export function ProjectCard({
         <div className="flex items-start justify-between gap-2">
           <div className="flex flex-col gap-1">
             <h3 className="font-semibold">{title}</h3>
-            <time className="text-xs text-muted-foreground">{dates}</time>
+            {dates && <span className="text-xs text-muted-foreground">{dates}</span>}
           </div>
           <Link
             href={detailHref || href || "#"}
