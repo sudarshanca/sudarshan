@@ -6,6 +6,7 @@ import { Typescript } from "@/components/ui/svgs/typescript";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
+import { ExpressIcon, RestApiIcon, JavaScriptIcon, TailwindIcon, ShadcnIcon, SqlIcon, PrismaIcon, D1Icon, GitIcon, GitHubIcon, CloudflareIcon, NginxIcon } from "@/components/ui/svgs/skill-icons";
 
 export const DATA = {
   name: "Sudarshan Reddy CA",
@@ -20,23 +21,23 @@ export const DATA = {
   avatarUrl: "/me.png",
   skills: [
     { name: "Node.js", icon: Nodejs },
-    { name: "Express.js", icon: undefined },
-    { name: "REST APIs", icon: undefined },
+    { name: "Express.js", icon: ExpressIcon },
+    { name: "REST APIs", icon: RestApiIcon },
     { name: "React.js", icon: ReactLight },
     { name: "Next.js", icon: NextjsIconDark },
-    { name: "JavaScript", icon: undefined },
+    { name: "JavaScript", icon: JavaScriptIcon },
     { name: "TypeScript", icon: Typescript },
-    { name: "Tailwind CSS", icon: undefined },
-    { name: "shadcn/ui", icon: undefined },
-    { name: "SQL", icon: undefined },
+    { name: "Tailwind CSS", icon: TailwindIcon },
+    { name: "shadcn/ui", icon: ShadcnIcon },
+    { name: "SQL", icon: SqlIcon },
     { name: "PostgreSQL", icon: Postgresql },
-    { name: "Prisma ORM", icon: undefined },
-    { name: "Cloudflare D1", icon: undefined },
-    { name: "Git", icon: undefined },
-    { name: "GitHub", icon: undefined },
+    { name: "Prisma ORM", icon: PrismaIcon },
+    { name: "Cloudflare D1", icon: D1Icon },
+    { name: "Git", icon: GitIcon },
+    { name: "GitHub", icon: GitHubIcon },
     { name: "Docker", icon: Docker },
-    { name: "Cloudflare", icon: undefined },
-    { name: "Nginx", icon: undefined },
+    { name: "Cloudflare", icon: CloudflareIcon },
+    { name: "Nginx", icon: NginxIcon },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
