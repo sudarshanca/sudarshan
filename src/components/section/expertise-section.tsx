@@ -1,3 +1,4 @@
+import { Badge } from "@/components/ui/badge";
 import { DATA } from "@/data/resume";
 import { Timeline, TimelineItem, TimelineConnectItem } from "@/components/timeline";
 
@@ -30,8 +31,15 @@ export default function ExpertiseSection() {
               </TimelineConnectItem>
               <div className="flex flex-1 flex-col justify-start gap-2 min-w-0">
                 <h3 className="font-semibold leading-none">{item.title}</h3>
-                <p className="text-sm text-muted-foreground">{item.stack}</p>
+                <p className="text-sm text-muted-foreground">{item.subtitle}</p>
                 <p className="text-sm text-muted-foreground leading-relaxed wrap-break-word">{item.description}</p>
+                <div className="mt-1 flex flex-wrap items-start gap-2">
+                  {item.tools.map((tool) => (
+                    <Badge key={tool} className="text-xs bg-primary text-primary-foreground rounded-md font-medium">
+                      {tool}
+                    </Badge>
+                  ))}
+                </div>
               </div>
             </TimelineItem>
           ))}
