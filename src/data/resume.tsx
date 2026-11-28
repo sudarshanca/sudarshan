@@ -198,7 +198,7 @@ export const DATA = {
       overview: "The website helps prospective customers explore interior design services, understand design stages and contact the team about their spaces.",
       approach: "Combined service content, visual project presentation and a staged design process to make consultation and project enquiries easier.",
       features: ["Residential and commercial interior services","Project and design galleries","Consultation and layout planning information","Project enquiry options"],
-      technologies: [],
+      technologies: ["HTML","CSS","Tailwind CSS","JavaScript","PHP"],
       href: "https://joshuainteriors.in/",
       image: "https://ik.imagekit.io/mokshitech7/mokshitech/projects/joshua-interiors",
       active: true,
