@@ -4,13 +4,8 @@ import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
-import { Python } from "@/components/ui/svgs/python";
-import { Golang } from "@/components/ui/svgs/golang";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
-import { Kubernetes } from "@/components/ui/svgs/kubernetes";
-import { Java } from "@/components/ui/svgs/java";
-import { Csharp } from "@/components/ui/svgs/csharp";
 
 export const DATA = {
   name: "Sudarshan Reddy CA",
@@ -24,17 +19,24 @@ export const DATA = {
     "I’m a Full Stack Developer with 3+ years of experience building responsive websites, admin dashboards, REST APIs, business platforms, and mobile applications. I work with Next.js, React, TypeScript, Node.js, Express.js, Flutter, PostgreSQL, and Prisma. My focus is on clean, maintainable code, reliable application architecture, and user-friendly software.",
   avatarUrl: "/me.png",
   skills: [
-    { name: "React", icon: ReactLight },
-    { name: "Next.js", icon: NextjsIconDark },
-    { name: "Typescript", icon: Typescript },
     { name: "Node.js", icon: Nodejs },
-    { name: "Python", icon: Python },
-    { name: "Go", icon: Golang },
-    { name: "Postgres", icon: Postgresql },
+    { name: "Express.js", icon: undefined },
+    { name: "REST APIs", icon: undefined },
+    { name: "React.js", icon: ReactLight },
+    { name: "Next.js", icon: NextjsIconDark },
+    { name: "JavaScript", icon: undefined },
+    { name: "TypeScript", icon: Typescript },
+    { name: "Tailwind CSS", icon: undefined },
+    { name: "shadcn/ui", icon: undefined },
+    { name: "SQL", icon: undefined },
+    { name: "PostgreSQL", icon: Postgresql },
+    { name: "Prisma ORM", icon: undefined },
+    { name: "Cloudflare D1", icon: undefined },
+    { name: "Git", icon: undefined },
+    { name: "GitHub", icon: undefined },
     { name: "Docker", icon: Docker },
-    { name: "Kubernetes", icon: Kubernetes },
-    { name: "Java", icon: Java },
-    { name: "C++", icon: Csharp },
+    { name: "Cloudflare", icon: undefined },
+    { name: "Nginx", icon: undefined },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -83,41 +85,41 @@ export const DATA = {
 
   work: [
     {
-      company: "Atomic Finance",
-      href: "https://atomic.finance",
+      company: "Sewaguru",
+      href: "https://sewaguru.in",
       badges: [],
-      location: "Remote",
-      title: "Bitcoin Protocol Engineer",
-      logoUrl: "/atomic.png",
-      start: "May 2021",
-      end: "Oct 2022",
+      location: "",
+      title: "Full Stack Developer",
+      logoUrl: "",
+      start: "Jan 2026",
+      end: "Present",
       description:
-        "Implemented the Bitcoin discreet log contract (DLC) protocol specifications as an open source Typescript SDK. Dockerized all microservices and setup production kubernetes cluster. Architected a data lake using AWS S3 and Athena for historical backtesting of bitcoin trading strategies. Built a mobile app using react native and typescript.",
+        "Develop web applications, admin dashboards, and backend APIs. Implement authentication, payment integrations, and database-backed features, and manage application deployment using Docker.",
     },
     {
-      company: "Shopify",
+      company: "Inventory Management",
+      href: "",
       badges: [],
-      href: "https://shopify.com",
-      location: "Remote",
-      title: "Software Engineer",
-      logoUrl: "/shopify.svg",
-      start: "January 2021",
-      end: "April 2021",
+      location: "",
+      title: "Developer",
+      logoUrl: "",
+      start: "Dec 2024",
+      end: "Dec 2025",
       description:
-        "Implemented a custom Kubernetes controller in Go to automate the deployment of MySQL and ProxySQL custom resources in order to enable 2,000+ internal developers to instantly deploy their app databases to production. Wrote several scripts in Go to automate MySQL database failovers while maintaining master-slave replication topologies and keeping Zookeeper nodes consistent with changes.",
+        "Worked on an inventory management application designed to support business operations and organize inventory workflows.",
     },
     {
-      company: "Nvidia",
-      href: "https://nvidia.com/",
+      company: "Crewdogs",
+      href: "",
       badges: [],
-      location: "Santa Clara, CA",
-      title: "Software Engineer",
-      logoUrl: "/nvidia.png",
-      start: "January 2020",
-      end: "April 2020",
+      location: "",
+      title: "Freelance Developer",
+      logoUrl: "",
+      start: "Apr 2023",
+      end: "Dec 2024",
       description:
-        "Architected and wrote the entire MVP of the GeForce Now Cloud Gaming internal admin and A/B testing dashboard using React, Redux, TypeScript, and Python.",
-    }
+        "Contributed to a client web development project during a freelance engagement.",
+    },
   ],
   education: [
     {
