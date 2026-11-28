@@ -10,7 +10,7 @@ import { ExpressIcon, RestApiIcon, JavaScriptIcon, TailwindIcon, ShadcnIcon, Sql
 
 export const DATA = {
   name: "Sudarshan Reddy CA",
-  initials: "DV",
+  initials: "SR",
   url: "https://dillion.io",
   location: "San Francisco, CA",
   locationLink: "https://www.google.com/maps/place/sanfrancisco",
@@ -18,7 +18,7 @@ export const DATA = {
     "Full Stack Developer building reliable web and mobile applications with modern technologies.",
   summary:
     "I’m a Full Stack Developer with 3+ years of experience building responsive websites, admin dashboards, REST APIs, business platforms, and mobile applications. I work with Next.js, React, TypeScript, Node.js, Express.js, Flutter, PostgreSQL, and Prisma. My focus is on clean, maintainable code, reliable application architecture, and user-friendly software.",
-  avatarUrl: "/me.png",
+  avatarUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/sudarshanreddyca.jpeg",
   resumeUrl: "/resume.pdf",
   skills: [
     { name: "Node.js", icon: Nodejs },
@@ -78,7 +78,7 @@ export const DATA = {
       badges: [],
       location: "",
       title: "Full Stack Developer",
-      logoUrl: "",
+      logoUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/LOGO.png",
       start: "Jan 2026",
       end: "Present",
       description:
@@ -90,7 +90,7 @@ export const DATA = {
       badges: [],
       location: "",
       title: "Developer",
-      logoUrl: "",
+      logoUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/queue1.png",
       start: "Dec 2024",
       end: "Dec 2025",
       description:
@@ -102,7 +102,7 @@ export const DATA = {
       badges: [],
       location: "",
       title: "Freelance Developer",
-      logoUrl: "",
+      logoUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/crewdogs_logo.jpeg",
       start: "Apr 2023",
       end: "Dec 2024",
       description:
