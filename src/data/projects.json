@@ -49,6 +49,7 @@
       "Booking management, payment options and service updates"
     ],
     "technologies": [
+      "Next.js",
       "HTML",
       "CSS",
       "Tailwind CSS",
@@ -150,13 +151,8 @@
       "CSS",
       "Tailwind CSS",
       "shadcn/ui",
-      "Node.js",
-      "REST APIs",
       "PostgreSQL",
-      "Prisma",
-      "Razorpay",
-      "Docker",
-      "Docker Compose"
+      "Prisma"
     ],
     "href": "https://www.sadhanasilks.com/",
     "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/Sadhana%20Silks%20Logo.png",
