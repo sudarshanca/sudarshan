@@ -174,7 +174,7 @@ export const DATA = {
     {
       title: "CNL Enterprises",
       slug: "cnl-enterprises",
-      featured: true,
+      featured: false,
       category: "Dealer catalogue website",
       dates: "",
       description: "A multi-division dealer website presenting construction machinery, tractors and three-wheelers with clear sales and after-sales enquiry pathways.",
@@ -191,7 +191,7 @@ export const DATA = {
     {
       title: "Joshua Interiors",
       slug: "joshua-interiors",
-      featured: false,
+      featured: true,
       category: "Interior design website",
       dates: "",
       description: "An interior design portfolio website presenting residential and commercial services, project imagery and consultation pathways.",
