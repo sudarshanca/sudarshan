@@ -21,21 +21,19 @@ export function absoluteUrl(path: string) {
 
 export const siteTitle = `${profile.name} | ${profile.jobTitle}`;
 export const siteDescription = `${profile.jobTitle} with ${profile.experience} years of experience building web and mobile applications using ${profile.technologies.slice(0, -1).join(", ")} and ${profile.technologies.at(-1)}.`;
+const socialImage = absoluteUrl(profile.socialImage);
+const socialImageAlt = `${profile.name}, ${profile.jobTitle}, with the SR monogram`;
 
 export const publicPages = {
   home: {
     path: "/",
     title: siteTitle,
     description: siteDescription,
-    image: "/og/home.png",
-    imageAlt: `${profile.name}, ${profile.jobTitle}, with the SR monogram`,
   },
   projects: {
     path: "/projects",
     title: `Projects | ${profile.name}`,
     description: `Explore ${profile.name}’s web and mobile projects, including a Flutter booking app, e-commerce storefronts, marketplaces and business websites.`,
-    image: "/og/projects.png",
-    imageAlt: `Web and mobile projects by ${profile.name}`,
   },
 } as const;
 
@@ -43,8 +41,6 @@ type PageSeo = {
   path: string;
   title: string;
   description: string;
-  image: string;
-  imageAlt: string;
 };
 
 export function projectSeo(project: Project): PageSeo {
@@ -52,14 +48,11 @@ export function projectSeo(project: Project): PageSeo {
     path: projectPath(project.slug),
     title: `${project.title} – ${project.seoFocus ?? project.category} | ${profile.name}`,
     description: project.description,
-    image: `/og/project/${project.slug}.png`,
-    imageAlt: `${project.title}, ${project.category} featured in ${profile.name}’s portfolio`,
   };
 }
 
 export function pageMetadata(page: PageSeo): Metadata {
   const url = absoluteUrl(page.path);
-  const image = absoluteUrl(page.image);
 
   return {
     title: page.title,
@@ -72,13 +65,13 @@ export function pageMetadata(page: PageSeo): Metadata {
       siteName: profile.name,
       type: "website",
       locale: "en_US",
-      images: [{ url: image, width: 1200, height: 630, type: "image/png", alt: page.imageAlt }],
+      images: [{ url: socialImage, width: 1200, height: 630, type: "image/png", alt: socialImageAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: page.title,
       description: page.description,
-      images: [{ url: image, alt: page.imageAlt }],
+      images: [{ url: socialImage, alt: socialImageAlt }],
     },
   };
 }

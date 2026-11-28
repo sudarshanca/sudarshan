@@ -12,8 +12,8 @@ Portfolio for Sudarshan Reddy CA, a Full Stack Developer. Built with Next.js App
 
 - Edit the author details in `src/data/profile.json`, project entries in `src/data/projects.json`, and work and education information in `src/data/resume.tsx`.
 - Keep existing project slugs stable. Each project record drives its detail route, metadata, structured data, and sitemap entry. Register new indexable top-level pages in `publicPages` in `src/lib/seo.ts` to share their metadata with the sitemap.
-- Place project logos in `public/images/projects/` as WebP files and reference them from the project data. Project cards use the first four listed technologies unless `socialTechnologies` selects a different subset. Projects without a supplied logo use a type-only card.
-- Run `pnpm generate:social` after updating the profile, project data, or monogram. The generator uses a local Chrome, Chromium, or Edge installation. Set `CHROMIUM_BIN` to its executable path if needed. Commit the resulting PNGs from `public/og/` and `public/icons/`. The production build checks the images and serves them as static files.
+- Use ImageKit URLs for the portrait and logos. Next.js builds responsive URLs that load directly from ImageKit.
+- All pages share the personal Open Graph and X card at `public/og/home.png`. Run `pnpm generate:social` after changing the profile information on the card or the SR monogram. The generator uses a local Chrome, Chromium, or Edge installation. Set `CHROMIUM_BIN` to its executable path if needed. Commit the personal card and generated icons. The production build checks their dimensions and serves them as static files.
 
 ## Deployment and discovery
 

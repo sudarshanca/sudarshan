@@ -81,7 +81,7 @@ export function projectSchema(project: Project) {
         name: project.title,
         url: project.href || absoluteUrl(page.path),
         description: project.overview,
-        image: absoluteUrl(page.image),
+        ...(project.image ? { image: project.image } : {}),
         contributor: { "@id": personId },
         genre: project.category,
         ...(project.technologies.length ? { keywords: project.technologies } : {}),

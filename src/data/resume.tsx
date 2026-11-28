@@ -67,7 +67,7 @@ export const DATA = {
       badges: [],
       location: "",
       title: "Full Stack Developer",
-      logoUrl: "/images/projects/sewaguru.webp",
+      logoUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/LOGO.png",
       start: "Jan 2026",
       end: "Present",
       description:
@@ -79,7 +79,7 @@ export const DATA = {
       badges: [],
       location: "",
       title: "Frontend Developer — Queue1 (Inventory Management)",
-      logoUrl: "/images/queue1.webp",
+      logoUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/queue1.png",
       start: "Dec 2024",
       end: "Dec 2025",
       description:
@@ -91,7 +91,7 @@ export const DATA = {
       badges: [],
       location: "",
       title: "Freelance Developer",
-      logoUrl: "/images/projects/crewdogs.webp",
+      logoUrl: "https://ik.imagekit.io/pj6cjkmph/portfolio/crewdogs_logo.jpeg",
       start: "Apr 2023",
       end: "Dec 2024",
       description:

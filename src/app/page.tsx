@@ -43,7 +43,7 @@ export default function Page() {
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
               <div className="relative size-24 overflow-hidden md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
-                <Image src="/images/portrait.webp" alt={`Portrait of ${profile.name}`} fill sizes="(min-width: 768px) 128px, 96px" preload className="object-cover" />
+                <Image src={profile.profileImage} alt={`Portrait of ${profile.name}`} fill sizes="(min-width: 768px) 128px, 96px" preload className="object-cover" />
               </div>
             </BlurFade>
           </div>

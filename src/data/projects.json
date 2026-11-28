@@ -21,7 +21,7 @@
       "Bootstrap"
     ],
     "href": "https://www.crewdogs.com/",
-    "image": "/images/projects/crewdogs.webp",
+    "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/crewdogs_logo.jpeg",
     "video": "",
     "links": [
       {
@@ -61,7 +61,7 @@
       "Prisma"
     ],
     "href": "https://www.sewaguru.in/",
-    "image": "/images/projects/sewaguru.webp",
+    "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/LOGO.png",
     "video": "",
     "links": [
       {
@@ -78,12 +78,6 @@
       }
     ],
     "seoFocus": "Web & Flutter App Development",
-    "socialTechnologies": [
-      "Flutter",
-      "Node.js",
-      "PostgreSQL",
-      "Tailwind CSS"
-    ],
     "application": {
       "category": "LifestyleApplication",
       "operatingSystems": [
@@ -123,12 +117,6 @@
     "video": "",
     "links": [],
     "seoFocus": "Multi-Tenant E-Commerce SaaS",
-    "socialTechnologies": [
-      "Next.js",
-      "TypeScript",
-      "Cloudflare Workers",
-      "Cloudflare D1"
-    ],
     "application": {
       "category": "BusinessApplication",
       "operatingSystems": [
@@ -157,7 +145,7 @@
       "Next.js"
     ],
     "href": "https://www.sadhanasilks.com/",
-    "image": "/images/projects/sadhana-silks.webp",
+    "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/Sadhana%20Silks%20Logo.png",
     "video": "",
     "links": [
       {
@@ -190,7 +178,7 @@
       "PHP"
     ],
     "href": "https://joshuainteriors.in/",
-    "image": "/images/projects/joshua-interiors.webp",
+    "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/joshuainteriors.jpeg",
     "video": "",
     "links": [
       {
@@ -198,13 +186,7 @@
         "href": "https://joshuainteriors.in/"
       }
     ],
-    "seoFocus": "Interior Design Website",
-    "socialTechnologies": [
-      "HTML",
-      "Tailwind CSS",
-      "JavaScript",
-      "PHP"
-    ]
+    "seoFocus": "Interior Design Website"
   },
   {
     "title": "Vardhann",
@@ -229,7 +211,7 @@
       "PHP"
     ],
     "href": "https://vardhann.in/",
-    "image": "/images/projects/vardhann.webp",
+    "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/vardhan.png",
     "video": "",
     "links": [
       {
@@ -237,13 +219,7 @@
         "href": "https://vardhann.in/"
       }
     ],
-    "seoFocus": "Construction & Real Estate Website",
-    "socialTechnologies": [
-      "HTML",
-      "Tailwind CSS",
-      "JavaScript",
-      "PHP"
-    ]
+    "seoFocus": "Construction & Real Estate Website"
   },
   {
     "title": "CNL Enterprises",
@@ -268,7 +244,7 @@
       "PHP"
     ],
     "href": "https://cnlenterprises.in/",
-    "image": "/images/projects/cnl-enterprises.webp",
+    "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/cnl.png",
     "video": "",
     "links": [
       {
@@ -276,13 +252,7 @@
         "href": "https://cnlenterprises.in/"
       }
     ],
-    "seoFocus": "Dealer Catalogue Website",
-    "socialTechnologies": [
-      "HTML",
-      "Tailwind CSS",
-      "JavaScript",
-      "PHP"
-    ]
+    "seoFocus": "Dealer Catalogue Website"
   },
   {
     "title": "CrossCourt Academy",
@@ -308,7 +278,7 @@
       "PHP"
     ],
     "href": "https://crosscourtacademy.com/",
-    "image": "/images/projects/crosscourt-academy.webp",
+    "image": "https://ik.imagekit.io/pj6cjkmph/portfolio/crosscourt.png",
     "video": "",
     "links": [
       {
@@ -316,12 +286,6 @@
         "href": "https://crosscourtacademy.com/"
       }
     ],
-    "seoFocus": "Badminton Court Booking Website",
-    "socialTechnologies": [
-      "HTML",
-      "Tailwind CSS",
-      "JavaScript",
-      "PHP"
-    ]
+    "seoFocus": "Badminton Court Booking Website"
   }
 ]
