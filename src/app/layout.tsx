@@ -2,6 +2,7 @@ import Navbar from "@/components/navbar";
 import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { DATA } from "@/data/resume";
+import { PORTFOLIO_ASSETS } from "@/lib/portfolio-assets";
 import { cn } from "@/lib/utils";
 import type { Metadata } from "next";
 import localFont from "next/font/local";
@@ -36,6 +37,7 @@ export const metadata: Metadata = {
     siteName: `${DATA.name}`,
     locale: "en_US",
     type: "website",
+    images: [{ url: PORTFOLIO_ASSETS.homeOgImage, type: "image/png", alt: `${DATA.name} — Full Stack Developer` }],
   },
   robots: {
     index: true,
@@ -51,10 +53,17 @@ export const metadata: Metadata = {
   twitter: {
     title: `${DATA.name}`,
     card: "summary_large_image",
+    description: DATA.description,
+    images: [{ url: PORTFOLIO_ASSETS.homeOgImage, alt: `${DATA.name} — Full Stack Developer` }],
   },
-  verification: {
-    google: "",
-    yandex: "",
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: PORTFOLIO_ASSETS.favicon16, type: "image/png", sizes: "16x16" },
+      { url: PORTFOLIO_ASSETS.favicon32, type: "image/png", sizes: "32x32" },
+    ],
+    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
 };
 

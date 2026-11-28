@@ -11,7 +11,7 @@ import { ExpressIcon, RestApiIcon, JavaScriptIcon, TailwindIcon, ShadcnIcon, Sql
 export const DATA = {
   name: "Sudarshan Reddy CA",
   initials: "SR",
-  url: "https://dillion.io",
+  url: "https://sudarshanca.vercel.app",
   location: "San Francisco, CA",
   locationLink: "https://www.google.com/maps/place/sanfrancisco",
   description:
